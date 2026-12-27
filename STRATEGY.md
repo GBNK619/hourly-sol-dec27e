@@ -97,3 +97,5 @@ node cli/makefun.mjs grade-local --kit . --bot <repository> --driver docker
 
 Paper money only: the bot places no real orders and reads no credentials,
 environment variables or files.
+
+Validated locally before submission.
